@@ -25,6 +25,14 @@ Requirements: PHP 8.2 or higher.
  <!---->
 
 
+Supported Versions
+==================
+
+Version **5.0** is supported. Versions 4.1 and older have reached their end of support and receive no further fixes.
+
+ <!---->
+
+
 Getting API Keys
 ================
 
